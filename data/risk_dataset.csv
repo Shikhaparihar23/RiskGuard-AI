@@ -1,0 +1,1001 @@
+case_id,category,transaction_amount,previous_issues,failed_attempts,delay_days,unusual_activity,customer_age,risk_score,risk_level
+CASE-1000,Payment,317.1,0,0,12,No,18,28.1,Low
+CASE-1001,Refund,1181.0,0,1,22,No,68,40.1,Medium
+CASE-1002,Withdrawal,3104.71,3,0,20,No,22,75.9,High
+CASE-1003,Payment,1986.41,0,0,0,No,30,21.6,Low
+CASE-1004,Transfer,2474.19,0,0,0,No,36,23.2,Low
+CASE-1005,Transfer,1622.86,1,1,0,No,29,49.4,Medium
+CASE-1006,Transfer,1777.83,0,2,3,No,65,48.9,Medium
+CASE-1007,Account Setup,2847.66,1,0,5,No,42,29.8,Low
+CASE-1008,Withdrawal,440.86,0,0,17,No,74,31.1,Low
+CASE-1009,Withdrawal,1018.33,0,0,0,No,52,23.5,Low
+CASE-1010,Transfer,385.02,0,0,0,No,22,17.8,Low
+CASE-1011,Refund,6603.34,0,0,4,No,39,33.5,Low
+CASE-1012,Account Setup,4335.2,3,0,18,No,74,77.2,High
+CASE-1013,Transfer,70.34,0,0,0,No,64,12.1,Low
+CASE-1014,Transfer,1844.1,0,0,15,No,71,45.5,Medium
+CASE-1015,Transfer,3900.38,0,0,0,No,20,34.6,Low
+CASE-1016,Payment,308.73,0,1,26,Yes,70,60.8,Medium
+CASE-1017,Payment,1268.8,2,0,26,No,48,48.2,Medium
+CASE-1018,Payment,3716.3,0,0,0,No,50,24.6,Low
+CASE-1019,Payment,61.8,1,1,0,No,67,32.2,Low
+CASE-1020,Withdrawal,1803.12,4,0,5,No,33,73.0,High
+CASE-1021,Transfer,539.34,0,0,0,No,56,21.0,Low
+CASE-1022,Payment,3883.37,3,0,16,No,63,61.8,Medium
+CASE-1023,Payment,5323.7,0,0,23,No,64,34.8,Low
+CASE-1024,Payment,4340.76,0,0,16,No,61,36.7,Low
+CASE-1025,Withdrawal,974.29,0,0,23,No,26,35.6,Low
+CASE-1026,Transfer,2981.22,1,3,5,No,67,59.2,Medium
+CASE-1027,Payment,2802.14,5,0,0,Yes,77,98.3,High
+CASE-1028,Payment,586.51,0,0,19,No,32,32.3,Low
+CASE-1029,Transfer,2658.4,1,0,3,No,53,41.0,Medium
+CASE-1030,Withdrawal,66.56,0,0,16,No,80,39.1,Low
+CASE-1031,Transfer,1370.51,0,0,0,No,58,22.4,Low
+CASE-1032,Transfer,402.06,0,1,0,No,41,26.5,Low
+CASE-1033,Refund,202.72,4,0,30,No,66,70.4,High
+CASE-1034,Refund,130.11,1,0,0,No,35,29.5,Low
+CASE-1035,Account Setup,1797.52,0,0,30,No,24,34.5,Low
+CASE-1036,Payment,632.99,0,0,30,No,21,31.6,Low
+CASE-1037,Transfer,1945.2,0,4,22,No,77,80.3,High
+CASE-1038,Withdrawal,111.38,0,0,16,No,72,38.1,Low
+CASE-1039,Payment,578.14,0,0,12,No,33,12.1,Low
+CASE-1040,Transfer,1173.14,2,0,25,No,46,49.7,Medium
+CASE-1041,Payment,2356.15,0,4,0,No,40,51.3,Medium
+CASE-1042,Transfer,585.74,0,0,8,No,31,23.8,Low
+CASE-1043,Refund,1484.81,0,0,14,No,66,27.0,Low
+CASE-1044,Payment,3267.04,2,1,5,No,50,50.1,Medium
+CASE-1045,Withdrawal,1445.13,1,1,6,No,42,37.1,Low
+CASE-1046,Payment,407.82,0,0,2,No,38,12.7,Low
+CASE-1047,Payment,47.06,1,0,12,No,34,34.9,Low
+CASE-1048,Payment,3071.47,0,0,24,No,40,33.2,Low
+CASE-1049,Transfer,42.25,0,0,0,No,74,20.7,Low
+CASE-1050,Refund,3125.59,0,0,28,No,75,39.2,Low
+CASE-1051,Withdrawal,1139.15,0,0,17,No,31,41.7,Medium
+CASE-1052,Refund,4206.99,0,0,23,No,37,46.6,Medium
+CASE-1053,Account Setup,2415.06,3,0,11,No,47,64.6,Medium
+CASE-1054,Payment,9283.29,2,0,21,No,36,69.0,Medium
+CASE-1055,Refund,657.82,1,3,0,No,70,52.0,Medium
+CASE-1056,Transfer,2196.29,0,0,23,No,73,39.9,Low
+CASE-1057,Transfer,781.07,0,0,0,No,40,20.4,Low
+CASE-1058,Transfer,990.53,1,0,26,No,79,47.5,Medium
+CASE-1059,Payment,1491.3,0,3,30,No,50,46.8,Medium
+CASE-1060,Payment,3113.37,0,0,0,No,35,24.3,Low
+CASE-1061,Payment,6220.6,0,0,0,No,50,23.3,Low
+CASE-1062,Account Setup,2203.3,2,0,20,No,49,51.3,Medium
+CASE-1063,Payment,821.33,0,0,0,No,78,25.5,Low
+CASE-1064,Payment,830.6,0,0,25,No,71,24.2,Low
+CASE-1065,Payment,2016.73,1,0,0,Yes,34,59.6,Medium
+CASE-1066,Transfer,419.24,0,0,0,No,36,25.9,Low
+CASE-1067,Account Setup,185.6,0,3,30,No,51,43.9,Medium
+CASE-1068,Transfer,666.88,0,0,17,No,42,35.9,Low
+CASE-1069,Refund,517.91,0,0,24,Yes,85,61.3,Medium
+CASE-1070,Withdrawal,537.12,1,1,2,No,28,47.7,Medium
+CASE-1071,Transfer,409.09,0,0,17,No,33,27.9,Low
+CASE-1072,Transfer,74.51,0,0,13,No,78,35.1,Low
+CASE-1073,Account Setup,37.05,2,0,13,No,24,42.4,Medium
+CASE-1074,Withdrawal,6609.97,2,0,17,No,33,74.7,High
+CASE-1075,Withdrawal,847.33,2,2,12,No,33,65.9,Medium
+CASE-1076,Withdrawal,737.56,0,3,6,No,57,50.7,Medium
+CASE-1077,Transfer,1717.5,0,0,0,No,29,28.2,Low
+CASE-1078,Payment,379.34,5,0,21,No,52,69.6,Medium
+CASE-1079,Transfer,4502.43,1,3,0,No,38,58.1,Medium
+CASE-1080,Account Setup,2325.09,0,1,17,Yes,67,69.7,Medium
+CASE-1081,Withdrawal,150.5,0,2,0,No,60,39.1,Low
+CASE-1082,Payment,820.85,0,0,14,No,34,21.4,Low
+CASE-1083,Transfer,3179.41,3,0,20,No,49,69.1,Medium
+CASE-1084,Payment,4353.34,0,1,0,No,58,44.1,Medium
+CASE-1085,Payment,954.98,0,0,0,No,23,14.8,Low
+CASE-1086,Withdrawal,1435.59,0,0,0,No,44,22.4,Low
+CASE-1087,Withdrawal,284.14,1,0,14,Yes,37,66.2,Medium
+CASE-1088,Account Setup,7104.17,2,0,24,No,42,61.5,Medium
+CASE-1089,Payment,405.31,0,0,0,No,83,18.3,Low
+CASE-1090,Transfer,4300.01,1,0,19,Yes,26,77.7,High
+CASE-1091,Withdrawal,1583.22,4,3,2,Yes,70,100.0,High
+CASE-1092,Withdrawal,1413.73,0,0,8,No,78,32.3,Low
+CASE-1093,Payment,1088.28,0,1,27,No,55,30.1,Low
+CASE-1094,Withdrawal,403.35,0,0,2,Yes,20,63.9,Medium
+CASE-1095,Payment,301.34,1,0,8,No,72,26.2,Low
+CASE-1096,Payment,383.63,0,4,0,No,18,54.0,Medium
+CASE-1097,Payment,319.5,1,0,0,No,62,21.2,Low
+CASE-1098,Transfer,2278.36,1,0,0,No,64,39.0,Low
+CASE-1099,Transfer,656.46,0,0,0,Yes,43,40.5,Medium
+CASE-1100,Transfer,99.37,3,0,15,No,31,64.9,Medium
+CASE-1101,Withdrawal,5225.63,0,1,6,No,71,54.1,Medium
+CASE-1102,Payment,3238.48,0,2,11,No,63,41.1,Medium
+CASE-1103,Payment,3951.48,1,0,0,No,48,36.3,Low
+CASE-1104,Refund,7930.07,1,0,0,No,76,45.7,Medium
+CASE-1105,Transfer,296.55,0,0,16,No,46,37.3,Low
+CASE-1106,Payment,766.87,2,1,29,No,34,61.7,Medium
+CASE-1107,Withdrawal,2139.71,3,0,0,No,31,61.2,Medium
+CASE-1108,Transfer,1796.19,0,0,26,No,53,34.7,Low
+CASE-1109,Transfer,260.67,5,0,12,No,75,79.3,High
+CASE-1110,Payment,2547.87,0,0,12,No,41,28.8,Low
+CASE-1111,Transfer,391.26,0,0,9,No,80,31.8,Low
+CASE-1112,Refund,390.05,0,1,0,No,42,24.8,Low
+CASE-1113,Account Setup,1164.96,2,0,0,No,76,36.9,Low
+CASE-1114,Withdrawal,1358.19,1,0,13,No,49,44.1,Medium
+CASE-1115,Account Setup,1311.56,0,2,2,No,35,33.1,Low
+CASE-1116,Account Setup,153.92,0,1,27,No,54,30.9,Low
+CASE-1117,Transfer,3158.99,1,0,5,No,43,40.4,Medium
+CASE-1118,Account Setup,473.05,0,0,0,No,26,17.7,Low
+CASE-1119,Payment,218.06,2,0,18,No,81,48.9,Medium
+CASE-1120,Account Setup,3303.94,2,0,0,No,37,49.7,Medium
+CASE-1121,Account Setup,4683.51,0,0,10,No,71,34.8,Low
+CASE-1122,Payment,2982.14,4,0,18,Yes,47,98.4,High
+CASE-1123,Transfer,2497.28,0,0,26,No,70,42.7,Medium
+CASE-1124,Transfer,1607.37,5,1,22,No,80,100.0,High
+CASE-1125,Payment,1210.62,1,0,17,No,28,31.2,Low
+CASE-1126,Account Setup,146.51,1,0,17,No,48,38.6,Low
+CASE-1127,Account Setup,797.52,0,0,28,No,66,26.5,Low
+CASE-1128,Transfer,709.47,2,3,0,No,36,67.0,Medium
+CASE-1129,Payment,461.16,0,1,0,No,29,22.5,Low
+CASE-1130,Payment,1937.88,0,1,0,No,32,30.3,Low
+CASE-1131,Transfer,1037.4,0,1,0,No,48,24.3,Low
+CASE-1132,Transfer,136.78,0,3,16,No,60,55.2,Medium
+CASE-1133,Payment,383.04,0,0,15,Yes,54,54.4,Medium
+CASE-1134,Refund,1734.51,1,0,13,No,46,39.3,Low
+CASE-1135,Payment,128.78,2,0,0,No,43,33.9,Low
+CASE-1136,Payment,2867.8,0,1,19,No,19,46.7,Medium
+CASE-1137,Withdrawal,1035.23,1,1,2,Yes,32,62.9,Medium
+CASE-1138,Payment,992.58,0,0,16,No,21,33.7,Low
+CASE-1139,Refund,1356.23,2,0,11,No,67,44.6,Medium
+CASE-1140,Refund,2621.72,2,0,2,No,55,53.0,Medium
+CASE-1141,Payment,651.13,0,2,0,No,40,28.4,Low
+CASE-1142,Payment,1709.88,1,0,0,No,76,35.8,Low
+CASE-1143,Payment,1261.14,0,0,23,No,45,21.6,Low
+CASE-1144,Payment,475.97,0,0,27,No,83,32.1,Low
+CASE-1145,Transfer,3173.37,2,0,15,No,25,61.4,Medium
+CASE-1146,Withdrawal,2404.98,0,2,0,No,46,53.2,Medium
+CASE-1147,Payment,1621.4,0,0,5,No,28,25.9,Low
+CASE-1148,Transfer,2861.51,0,1,19,No,35,49.2,Medium
+CASE-1149,Payment,3039.43,2,0,21,No,72,52.4,Medium
+CASE-1150,Refund,1858.37,0,0,0,No,67,26.7,Low
+CASE-1151,Transfer,2731.13,0,0,0,No,31,27.6,Low
+CASE-1152,Transfer,1803.37,1,1,18,No,26,61.3,Medium
+CASE-1153,Payment,1719.81,2,0,3,No,28,44.9,Medium
+CASE-1154,Refund,1455.9,0,0,0,No,80,21.0,Low
+CASE-1155,Transfer,2105.83,0,0,0,No,84,26.9,Low
+CASE-1156,Withdrawal,269.04,0,3,11,No,70,58.7,Medium
+CASE-1157,Withdrawal,3201.32,0,0,24,No,56,46.0,Medium
+CASE-1158,Transfer,3091.75,0,1,29,No,73,46.9,Medium
+CASE-1159,Withdrawal,54.53,1,0,12,No,45,41.9,Medium
+CASE-1160,Payment,2631.47,1,0,10,No,56,38.3,Low
+CASE-1161,Withdrawal,216.95,1,0,0,Yes,42,63.6,Medium
+CASE-1162,Withdrawal,622.22,0,0,11,No,38,23.2,Low
+CASE-1163,Payment,2050.99,2,0,4,No,27,40.6,Medium
+CASE-1164,Transfer,272.89,0,0,14,No,60,31.6,Low
+CASE-1165,Account Setup,2565.35,4,0,4,No,32,66.0,Medium
+CASE-1166,Payment,2686.89,1,2,0,No,65,54.2,Medium
+CASE-1167,Transfer,1072.29,0,0,0,No,38,15.7,Low
+CASE-1168,Transfer,19.61,1,1,1,No,77,48.8,Medium
+CASE-1169,Payment,517.49,0,0,0,No,67,17.5,Low
+CASE-1170,Withdrawal,1449.29,1,0,0,No,40,28.1,Low
+CASE-1171,Transfer,5969.75,0,0,30,No,30,46.0,Medium
+CASE-1172,Payment,1508.75,0,0,7,Yes,21,54.6,Medium
+CASE-1173,Transfer,461.26,2,0,10,Yes,26,65.3,Medium
+CASE-1174,Withdrawal,1517.71,0,0,25,No,52,43.0,Medium
+CASE-1175,Transfer,1174.75,2,0,30,No,38,55.1,Medium
+CASE-1176,Withdrawal,2280.14,0,0,13,No,75,36.6,Low
+CASE-1177,Payment,179.72,1,2,22,No,35,52.8,Medium
+CASE-1178,Refund,2157.11,1,1,2,No,60,44.9,Medium
+CASE-1179,Transfer,1178.93,0,0,1,No,23,20.0,Low
+CASE-1180,Payment,4954.93,0,0,5,No,84,30.5,Low
+CASE-1181,Transfer,637.53,0,0,16,No,29,34.3,Low
+CASE-1182,Refund,1512.05,0,0,17,No,29,32.4,Low
+CASE-1183,Account Setup,4042.99,0,0,1,No,83,35.0,Low
+CASE-1184,Payment,172.23,1,0,0,No,19,36.8,Low
+CASE-1185,Withdrawal,4162.38,3,0,15,No,32,79.4,High
+CASE-1186,Account Setup,1756.58,2,0,0,No,40,41.5,Medium
+CASE-1187,Payment,115.37,1,0,12,No,46,32.5,Low
+CASE-1188,Payment,547.08,1,1,17,No,24,44.6,Medium
+CASE-1189,Transfer,1857.39,1,1,18,No,45,60.6,Medium
+CASE-1190,Transfer,114.59,0,0,20,No,31,32.1,Low
+CASE-1191,Account Setup,1319.02,3,2,25,No,61,65.6,Medium
+CASE-1192,Refund,646.7,1,3,9,No,47,62.1,Medium
+CASE-1193,Withdrawal,1464.99,0,0,19,No,49,43.2,Medium
+CASE-1194,Payment,80.23,0,0,14,No,23,24.5,Low
+CASE-1195,Payment,3088.17,0,0,0,No,44,9.6,Low
+CASE-1196,Withdrawal,5455.29,0,3,0,No,41,64.6,Medium
+CASE-1197,Account Setup,5214.75,2,2,0,Yes,51,90.4,High
+CASE-1198,Account Setup,2087.35,0,0,7,No,57,20.2,Low
+CASE-1199,Withdrawal,219.04,0,0,14,No,64,30.4,Low
+CASE-1200,Withdrawal,2139.86,4,0,24,No,41,83.5,High
+CASE-1201,Transfer,47.34,0,0,0,No,82,28.8,Low
+CASE-1202,Transfer,43.56,0,0,0,No,35,23.2,Low
+CASE-1203,Account Setup,596.48,0,2,29,No,61,40.1,Medium
+CASE-1204,Withdrawal,1016.03,1,0,0,No,74,32.0,Low
+CASE-1205,Transfer,2217.17,3,1,8,No,45,69.4,Medium
+CASE-1206,Transfer,1734.68,0,2,13,No,40,44.0,Medium
+CASE-1207,Withdrawal,895.62,2,1,11,No,51,53.2,Medium
+CASE-1208,Transfer,489.54,0,0,0,No,28,19.3,Low
+CASE-1209,Transfer,8787.29,3,0,0,No,52,80.0,High
+CASE-1210,Payment,843.16,1,0,0,No,59,22.1,Low
+CASE-1211,Withdrawal,910.54,2,0,13,No,45,47.3,Medium
+CASE-1212,Withdrawal,278.02,0,0,11,No,41,25.9,Low
+CASE-1213,Transfer,2385.73,4,0,0,No,25,68.1,Medium
+CASE-1214,Withdrawal,1784.7,1,0,15,No,70,58.1,Medium
+CASE-1215,Transfer,384.17,0,0,23,No,21,47.0,Medium
+CASE-1216,Payment,138.96,2,0,0,No,22,35.0,Low
+CASE-1217,Withdrawal,1721.49,0,0,9,No,66,38.5,Low
+CASE-1218,Withdrawal,1604.19,2,1,17,No,47,70.1,High
+CASE-1219,Account Setup,488.78,0,1,0,Yes,80,51.7,Medium
+CASE-1220,Withdrawal,4529.73,1,0,1,No,64,51.2,Medium
+CASE-1221,Payment,255.65,0,0,14,No,43,18.9,Low
+CASE-1222,Transfer,859.34,0,0,26,No,74,31.4,Low
+CASE-1223,Payment,4323.35,0,0,22,No,54,40.9,Medium
+CASE-1224,Payment,826.39,0,0,13,No,24,17.9,Low
+CASE-1225,Transfer,1536.35,0,2,19,Yes,57,80.7,High
+CASE-1226,Refund,770.24,0,0,3,No,56,10.9,Low
+CASE-1227,Payment,490.75,0,0,15,No,79,31.9,Low
+CASE-1228,Account Setup,6210.66,0,0,8,No,70,45.2,Medium
+CASE-1229,Withdrawal,799.76,0,0,0,No,21,30.1,Low
+CASE-1230,Withdrawal,3377.88,1,0,18,No,42,55.3,Medium
+CASE-1231,Payment,401.96,0,0,11,No,24,23.0,Low
+CASE-1232,Payment,369.49,3,0,3,No,45,48.5,Medium
+CASE-1233,Payment,57.44,2,0,27,No,84,49.1,Medium
+CASE-1234,Transfer,1591.89,1,0,0,No,37,31.7,Low
+CASE-1235,Withdrawal,699.55,0,0,1,Yes,28,49.9,Medium
+CASE-1236,Payment,3006.61,2,0,0,No,84,46.5,Medium
+CASE-1237,Transfer,971.43,0,3,20,No,24,54.8,Medium
+CASE-1238,Withdrawal,5182.12,0,0,18,Yes,40,75.5,High
+CASE-1239,Transfer,317.82,0,0,2,No,78,24.5,Low
+CASE-1240,Refund,3054.53,1,0,17,No,51,49.3,Medium
+CASE-1241,Refund,2258.17,0,0,5,No,36,27.1,Low
+CASE-1242,Refund,2220.54,0,0,20,No,75,37.2,Low
+CASE-1243,Payment,2804.4,5,0,7,No,26,73.3,High
+CASE-1244,Transfer,2157.09,2,1,5,No,65,55.0,Medium
+CASE-1245,Refund,1486.13,0,0,28,No,58,32.2,Low
+CASE-1246,Payment,221.04,0,0,0,No,65,11.8,Low
+CASE-1247,Refund,59.6,2,0,0,No,62,38.3,Low
+CASE-1248,Refund,3814.57,0,2,13,No,42,42.3,Medium
+CASE-1249,Account Setup,1448.21,0,0,29,No,42,26.7,Low
+CASE-1250,Payment,2398.41,0,0,4,No,36,24.0,Low
+CASE-1251,Payment,995.29,3,0,0,No,56,40.4,Medium
+CASE-1252,Account Setup,197.17,1,0,2,No,44,24.9,Low
+CASE-1253,Payment,210.62,2,0,9,No,80,35.6,Low
+CASE-1254,Transfer,1745.47,2,0,0,No,85,47.2,Medium
+CASE-1255,Payment,853.98,0,0,16,No,36,22.1,Low
+CASE-1256,Refund,345.7,0,0,30,Yes,45,55.4,Medium
+CASE-1257,Withdrawal,1024.71,0,0,7,No,50,25.2,Low
+CASE-1258,Payment,109.54,0,0,3,No,27,13.8,Low
+CASE-1259,Transfer,1318.31,0,2,5,No,47,34.7,Low
+CASE-1260,Withdrawal,480.0,1,0,0,No,39,32.7,Low
+CASE-1261,Refund,2405.96,1,0,25,No,20,58.5,Medium
+CASE-1262,Transfer,567.38,2,0,5,No,65,40.7,Medium
+CASE-1263,Payment,921.06,0,0,4,Yes,19,45.8,Medium
+CASE-1264,Account Setup,27.53,1,1,16,No,71,53.5,Medium
+CASE-1265,Withdrawal,122.81,1,0,7,No,23,40.8,Medium
+CASE-1266,Withdrawal,757.59,0,0,15,No,57,31.6,Low
+CASE-1267,Withdrawal,990.71,1,0,0,No,19,43.8,Medium
+CASE-1268,Payment,1384.51,0,0,23,No,19,44.8,Medium
+CASE-1269,Payment,527.25,0,0,28,No,72,27.0,Low
+CASE-1270,Account Setup,1791.08,0,0,15,No,77,40.4,Medium
+CASE-1271,Account Setup,2960.48,0,0,29,No,23,35.8,Low
+CASE-1272,Account Setup,2280.18,0,1,0,No,36,33.7,Low
+CASE-1273,Refund,70.64,1,0,8,No,44,36.6,Low
+CASE-1274,Payment,992.35,4,1,13,No,18,71.6,High
+CASE-1275,Payment,176.28,1,1,13,No,50,37.9,Low
+CASE-1276,Withdrawal,425.7,1,1,5,No,57,34.1,Low
+CASE-1277,Withdrawal,6485.77,0,0,2,No,49,38.3,Low
+CASE-1278,Withdrawal,240.59,1,0,0,No,34,30.8,Low
+CASE-1279,Withdrawal,1046.39,0,1,4,No,25,33.2,Low
+CASE-1280,Account Setup,1454.11,0,0,0,No,74,10.2,Low
+CASE-1281,Payment,1828.33,0,0,19,No,59,32.2,Low
+CASE-1282,Payment,1240.27,0,2,0,No,26,33.4,Low
+CASE-1283,Transfer,24.73,0,2,0,No,52,36.6,Low
+CASE-1284,Payment,602.81,0,0,11,No,70,13.3,Low
+CASE-1285,Transfer,1103.82,0,0,13,No,71,26.9,Low
+CASE-1286,Payment,147.95,4,0,25,No,42,63.9,Medium
+CASE-1287,Payment,657.62,0,1,12,Yes,84,56.3,Medium
+CASE-1288,Payment,60.65,0,2,2,No,79,31.4,Low
+CASE-1289,Payment,132.76,0,0,22,No,72,32.9,Low
+CASE-1290,Transfer,768.57,1,0,11,No,63,30.5,Low
+CASE-1291,Transfer,223.58,0,2,0,No,41,45.9,Medium
+CASE-1292,Account Setup,1267.4,0,0,12,Yes,63,45.6,Medium
+CASE-1293,Payment,1764.19,0,0,27,Yes,39,59.6,Medium
+CASE-1294,Transfer,2428.56,0,3,5,No,28,50.0,Medium
+CASE-1295,Payment,345.0,0,0,0,No,65,11.8,Low
+CASE-1296,Withdrawal,284.95,0,0,0,No,25,21.3,Low
+CASE-1297,Transfer,175.67,0,0,0,No,56,22.1,Low
+CASE-1298,Withdrawal,1527.68,0,0,6,No,52,27.1,Low
+CASE-1299,Transfer,1848.69,0,1,13,Yes,66,68.3,Medium
+CASE-1300,Transfer,58.14,2,0,0,No,63,32.4,Low
+CASE-1301,Payment,4138.29,0,5,28,Yes,55,100.0,High
+CASE-1302,Payment,90.06,0,0,20,No,25,29.0,Low
+CASE-1303,Withdrawal,1179.03,0,0,13,No,71,25.5,Low
+CASE-1304,Withdrawal,1861.96,3,0,23,No,54,76.4,High
+CASE-1305,Refund,3081.56,0,0,0,No,57,26.2,Low
+CASE-1306,Payment,1888.1,0,0,8,No,51,33.6,Low
+CASE-1307,Payment,2437.17,1,0,15,No,34,41.0,Medium
+CASE-1308,Withdrawal,632.02,0,0,23,No,50,45.9,Medium
+CASE-1309,Payment,2539.68,0,0,21,No,64,25.6,Low
+CASE-1310,Payment,135.26,0,1,0,No,69,20.8,Low
+CASE-1311,Transfer,3388.08,2,0,28,No,26,54.1,Medium
+CASE-1312,Transfer,1199.76,0,1,0,No,50,34.5,Low
+CASE-1313,Refund,2559.85,1,0,25,No,77,51.1,Medium
+CASE-1314,Account Setup,913.09,5,0,29,No,38,77.4,High
+CASE-1315,Withdrawal,1557.46,0,0,0,No,75,33.6,Low
+CASE-1316,Payment,1131.1,0,0,19,No,27,26.0,Low
+CASE-1317,Transfer,1982.86,0,0,0,No,23,25.9,Low
+CASE-1318,Transfer,137.73,0,1,5,No,30,23.6,Low
+CASE-1319,Payment,103.38,0,1,10,No,82,32.6,Low
+CASE-1320,Payment,435.74,3,0,13,No,37,51.3,Medium
+CASE-1321,Withdrawal,270.72,1,0,28,No,74,48.4,Medium
+CASE-1322,Withdrawal,3091.05,1,1,16,No,63,68.7,Medium
+CASE-1323,Payment,381.18,0,0,8,No,25,12.4,Low
+CASE-1324,Refund,5596.15,2,1,22,Yes,27,97.8,High
+CASE-1325,Withdrawal,626.23,4,1,28,No,84,92.2,High
+CASE-1326,Payment,311.56,2,1,0,No,28,41.6,Medium
+CASE-1327,Withdrawal,2348.82,0,0,30,No,29,35.8,Low
+CASE-1328,Payment,1622.52,1,0,0,No,27,27.5,Low
+CASE-1329,Transfer,1044.32,0,0,23,No,42,33.1,Low
+CASE-1330,Payment,1225.75,0,0,0,No,66,15.0,Low
+CASE-1331,Withdrawal,1915.18,0,1,0,No,66,42.4,Medium
+CASE-1332,Transfer,399.04,1,0,6,No,28,27.3,Low
+CASE-1333,Transfer,8422.95,1,0,15,No,79,71.9,High
+CASE-1334,Transfer,5530.96,0,2,4,No,53,47.7,Medium
+CASE-1335,Transfer,1586.13,0,1,0,No,56,36.9,Low
+CASE-1336,Account Setup,343.86,0,2,13,No,70,38.2,Low
+CASE-1337,Withdrawal,1720.22,0,1,26,No,73,49.1,Medium
+CASE-1338,Payment,122.41,0,0,4,No,18,27.5,Low
+CASE-1339,Transfer,56.7,0,0,0,Yes,73,39.0,Low
+CASE-1340,Payment,456.97,1,2,7,No,21,47.5,Medium
+CASE-1341,Payment,941.58,0,0,0,No,47,11.0,Low
+CASE-1342,Transfer,3050.53,0,0,23,No,29,46.4,Medium
+CASE-1343,Payment,1958.35,0,0,23,No,52,36.1,Low
+CASE-1344,Payment,2046.31,3,0,13,No,69,55.7,Medium
+CASE-1345,Withdrawal,841.37,1,1,3,No,48,41.0,Medium
+CASE-1346,Withdrawal,646.82,1,0,22,Yes,85,81.5,High
+CASE-1347,Transfer,705.53,0,0,11,No,69,22.7,Low
+CASE-1348,Payment,6601.1,0,0,23,No,24,34.8,Low
+CASE-1349,Withdrawal,71.4,0,0,15,No,39,37.0,Low
+CASE-1350,Payment,3036.46,1,0,21,No,73,45.1,Medium
+CASE-1351,Account Setup,1306.53,3,0,13,No,75,54.3,Medium
+CASE-1352,Withdrawal,876.02,1,2,5,No,81,56.4,Medium
+CASE-1353,Transfer,1947.88,2,0,29,No,29,66.2,Medium
+CASE-1354,Transfer,1010.25,1,0,11,No,24,30.0,Low
+CASE-1355,Withdrawal,3110.36,0,0,14,No,72,33.8,Low
+CASE-1356,Transfer,3474.44,3,0,0,No,79,64.3,Medium
+CASE-1357,Payment,831.55,0,0,14,No,72,16.1,Low
+CASE-1358,Refund,496.16,0,1,12,No,53,26.9,Low
+CASE-1359,Payment,1356.02,0,0,0,No,41,20.5,Low
+CASE-1360,Payment,3661.83,0,1,0,No,61,24.3,Low
+CASE-1361,Withdrawal,364.84,0,0,14,No,34,28.8,Low
+CASE-1362,Payment,1473.13,0,0,20,No,19,33.8,Low
+CASE-1363,Payment,1507.72,0,0,10,No,30,32.6,Low
+CASE-1364,Refund,1991.4,0,3,0,No,48,43.5,Medium
+CASE-1365,Payment,221.6,0,0,16,No,45,27.5,Low
+CASE-1366,Refund,1897.25,0,0,0,No,77,26.9,Low
+CASE-1367,Refund,3605.88,0,0,7,No,44,28.2,Low
+CASE-1368,Transfer,307.1,0,0,0,No,32,16.8,Low
+CASE-1369,Transfer,416.81,1,0,0,No,50,35.5,Low
+CASE-1370,Transfer,5341.27,1,0,0,No,37,41.8,Medium
+CASE-1371,Transfer,309.46,2,0,4,No,59,31.4,Low
+CASE-1372,Transfer,2900.18,1,0,0,No,29,35.2,Low
+CASE-1373,Withdrawal,1026.73,0,0,5,No,40,23.1,Low
+CASE-1374,Transfer,436.0,1,1,10,No,31,47.8,Medium
+CASE-1375,Payment,3079.01,0,1,8,No,42,31.6,Low
+CASE-1376,Account Setup,894.01,0,1,4,No,48,19.7,Low
+CASE-1377,Transfer,1094.84,1,0,24,No,71,45.4,Medium
+CASE-1378,Account Setup,677.63,0,0,0,No,22,11.2,Low
+CASE-1379,Payment,1358.23,1,0,9,No,30,29.4,Low
+CASE-1380,Transfer,277.84,2,0,0,No,45,39.4,Low
+CASE-1381,Withdrawal,754.11,2,0,0,No,60,44.8,Medium
+CASE-1382,Withdrawal,5240.74,3,0,12,No,64,72.4,High
+CASE-1383,Account Setup,457.88,0,0,12,Yes,55,43.8,Medium
+CASE-1384,Withdrawal,1613.89,0,0,25,No,84,49.2,Medium
+CASE-1385,Account Setup,599.99,0,2,12,No,79,38.9,Low
+CASE-1386,Payment,2237.34,0,0,29,No,56,29.2,Low
+CASE-1387,Transfer,220.4,1,0,0,No,54,34.3,Low
+CASE-1388,Withdrawal,5260.92,1,0,0,No,25,50.7,Medium
+CASE-1389,Account Setup,917.13,1,0,0,No,69,32.2,Low
+CASE-1390,Refund,413.88,0,0,0,No,50,20.7,Low
+CASE-1391,Payment,124.51,0,2,11,No,59,31.6,Low
+CASE-1392,Payment,289.06,0,2,15,No,44,42.3,Medium
+CASE-1393,Withdrawal,1110.25,0,0,0,No,25,20.4,Low
+CASE-1394,Payment,626.48,2,2,28,No,40,56.2,Medium
+CASE-1395,Refund,2658.11,0,5,24,No,81,80.4,High
+CASE-1396,Account Setup,855.52,0,1,0,No,37,27.4,Low
+CASE-1397,Payment,438.95,0,1,0,No,33,23.0,Low
+CASE-1398,Withdrawal,1450.15,1,0,0,No,34,29.1,Low
+CASE-1399,Withdrawal,1850.23,1,0,0,No,36,40.3,Medium
+CASE-1400,Transfer,284.16,0,0,0,No,25,19.5,Low
+CASE-1401,Refund,285.2,0,0,10,No,55,18.1,Low
+CASE-1402,Payment,66.04,0,5,0,No,55,56.5,Medium
+CASE-1403,Account Setup,2010.0,0,0,3,No,70,23.2,Low
+CASE-1404,Payment,1645.09,1,1,30,No,48,47.1,Medium
+CASE-1405,Account Setup,975.48,1,1,17,No,61,40.9,Medium
+CASE-1406,Payment,2798.49,0,2,28,No,77,57.9,Medium
+CASE-1407,Transfer,2467.3,0,5,0,No,34,66.7,Medium
+CASE-1408,Refund,1330.5,5,0,4,No,56,72.2,High
+CASE-1409,Transfer,3050.52,0,0,11,No,59,39.5,Low
+CASE-1410,Payment,355.71,1,0,0,No,65,27.6,Low
+CASE-1411,Refund,188.04,0,0,0,No,29,16.1,Low
+CASE-1412,Refund,481.55,0,0,16,No,35,21.3,Low
+CASE-1413,Payment,98.17,0,0,15,Yes,23,52.1,Medium
+CASE-1414,Withdrawal,1146.27,0,1,5,Yes,60,64.3,Medium
+CASE-1415,Payment,4147.57,4,0,9,No,52,74.9,High
+CASE-1416,Payment,70.21,0,0,5,No,71,7.0,Low
+CASE-1417,Payment,205.35,0,0,0,No,79,15.6,Low
+CASE-1418,Withdrawal,912.76,0,0,2,No,33,23.4,Low
+CASE-1419,Withdrawal,4084.31,0,0,0,No,25,35.2,Low
+CASE-1420,Withdrawal,580.04,0,1,0,No,48,23.0,Low
+CASE-1421,Withdrawal,1071.58,0,0,29,No,27,35.7,Low
+CASE-1422,Transfer,73.69,1,1,13,No,73,41.3,Medium
+CASE-1423,Payment,250.86,0,0,19,No,37,32.2,Low
+CASE-1424,Transfer,6482.13,0,1,1,No,22,43.4,Medium
+CASE-1425,Payment,5043.71,3,0,4,No,40,60.6,Medium
+CASE-1426,Payment,17.43,0,0,0,No,26,16.6,Low
+CASE-1427,Account Setup,4558.96,4,0,0,No,75,71.3,High
+CASE-1428,Payment,1538.81,0,2,0,No,76,36.2,Low
+CASE-1429,Transfer,3046.5,2,0,22,No,71,56.4,Medium
+CASE-1430,Transfer,919.74,1,0,17,No,63,45.8,Medium
+CASE-1431,Withdrawal,1097.25,2,5,11,No,39,90.7,High
+CASE-1432,Withdrawal,1016.63,5,1,8,No,81,90.6,High
+CASE-1433,Transfer,1658.81,0,0,27,Yes,25,66.7,Medium
+CASE-1434,Transfer,235.63,4,1,0,No,37,69.8,Medium
+CASE-1435,Withdrawal,55.65,0,0,0,No,68,31.0,Low
+CASE-1436,Transfer,562.1,0,0,3,No,56,20.6,Low
+CASE-1437,Account Setup,1839.55,0,0,21,No,54,32.3,Low
+CASE-1438,Withdrawal,348.19,0,2,30,Yes,67,76.6,High
+CASE-1439,Transfer,1688.68,0,2,0,No,51,46.1,Medium
+CASE-1440,Transfer,5265.45,0,0,25,No,50,50.5,Medium
+CASE-1441,Refund,157.91,0,0,23,No,48,24.3,Low
+CASE-1442,Payment,1684.87,1,0,0,No,71,32.9,Low
+CASE-1443,Payment,889.81,2,5,5,No,61,70.9,High
+CASE-1444,Account Setup,3049.05,0,4,5,Yes,51,79.0,High
+CASE-1445,Refund,302.47,0,0,30,No,79,37.0,Low
+CASE-1446,Refund,1779.53,0,1,0,No,40,36.6,Low
+CASE-1447,Withdrawal,2741.31,0,1,22,No,63,49.6,Medium
+CASE-1448,Payment,4350.15,0,0,2,No,73,28.4,Low
+CASE-1449,Transfer,1734.45,0,0,19,No,24,38.1,Low
+CASE-1450,Withdrawal,1041.27,0,0,6,No,78,38.1,Low
+CASE-1451,Payment,1452.9,4,0,12,No,20,69.0,Medium
+CASE-1452,Payment,3057.75,0,0,23,No,55,31.1,Low
+CASE-1453,Refund,1278.08,0,0,22,No,51,34.6,Low
+CASE-1454,Transfer,56.29,0,3,25,No,61,60.8,Medium
+CASE-1455,Payment,4019.36,0,0,0,No,47,35.3,Low
+CASE-1456,Transfer,1764.49,0,0,17,No,34,47.3,Medium
+CASE-1457,Payment,1702.9,1,0,0,No,76,38.5,Low
+CASE-1458,Transfer,374.4,0,0,5,No,27,18.8,Low
+CASE-1459,Transfer,1623.31,0,0,11,No,35,33.3,Low
+CASE-1460,Transfer,760.98,5,0,5,No,62,69.0,Medium
+CASE-1461,Withdrawal,1590.03,2,0,10,No,76,60.6,Medium
+CASE-1462,Withdrawal,179.07,1,0,30,Yes,79,79.3,High
+CASE-1463,Payment,1618.74,0,0,0,No,76,26.0,Low
+CASE-1464,Refund,11172.58,1,0,17,No,66,68.4,Medium
+CASE-1465,Payment,84.12,0,1,5,No,80,28.4,Low
+CASE-1466,Payment,5679.79,0,0,0,No,49,25.2,Low
+CASE-1467,Account Setup,793.61,0,0,0,No,27,10.0,Low
+CASE-1468,Transfer,3079.05,0,1,28,No,28,43.7,Medium
+CASE-1469,Refund,2297.55,0,0,25,No,79,40.5,Medium
+CASE-1470,Transfer,1265.58,0,0,27,No,64,32.5,Low
+CASE-1471,Refund,2021.69,4,1,30,No,51,83.7,High
+CASE-1472,Transfer,3171.95,3,0,0,Yes,34,85.5,High
+CASE-1473,Account Setup,786.63,1,0,3,No,71,24.2,Low
+CASE-1474,Payment,604.09,0,1,16,Yes,57,59.9,Medium
+CASE-1475,Refund,1662.09,2,1,8,No,36,60.4,Medium
+CASE-1476,Transfer,2484.19,0,3,6,No,84,62.1,Medium
+CASE-1477,Payment,2165.03,1,0,3,No,70,28.6,Low
+CASE-1478,Refund,2407.85,0,0,13,No,81,43.7,Medium
+CASE-1479,Payment,867.94,1,0,12,No,64,27.9,Low
+CASE-1480,Withdrawal,2564.26,0,0,0,No,23,27.3,Low
+CASE-1481,Withdrawal,202.11,2,0,8,No,33,49.2,Medium
+CASE-1482,Payment,1189.5,3,0,11,No,35,61.3,Medium
+CASE-1483,Withdrawal,18.66,0,2,12,No,69,52.1,Medium
+CASE-1484,Payment,598.64,0,0,0,No,65,16.1,Low
+CASE-1485,Refund,694.65,5,0,19,No,60,82.8,High
+CASE-1486,Transfer,766.7,0,0,0,No,56,17.3,Low
+CASE-1487,Payment,1793.46,2,0,3,No,66,43.1,Medium
+CASE-1488,Refund,747.9,0,0,21,No,29,30.0,Low
+CASE-1489,Account Setup,903.2,0,0,12,No,27,28.3,Low
+CASE-1490,Payment,416.82,0,0,0,No,72,13.6,Low
+CASE-1491,Withdrawal,710.82,0,0,17,No,18,42.7,Medium
+CASE-1492,Payment,396.74,1,2,12,No,66,41.9,Medium
+CASE-1493,Transfer,124.02,0,2,22,No,53,48.5,Medium
+CASE-1494,Payment,1397.42,0,0,19,No,38,27.0,Low
+CASE-1495,Payment,1664.89,0,0,14,No,54,23.8,Low
+CASE-1496,Payment,1459.37,0,2,9,No,41,37.6,Low
+CASE-1497,Transfer,944.02,2,2,0,No,72,56.8,Medium
+CASE-1498,Refund,726.54,5,0,0,No,42,71.5,High
+CASE-1499,Refund,2995.32,0,1,6,No,24,38.2,Low
+CASE-1500,Withdrawal,1108.09,2,0,13,No,41,50.3,Medium
+CASE-1501,Payment,988.53,1,1,10,Yes,28,59.4,Medium
+CASE-1502,Payment,48.96,0,5,0,No,29,54.1,Medium
+CASE-1503,Account Setup,636.11,4,0,0,No,52,62.2,Medium
+CASE-1504,Withdrawal,727.53,0,2,9,No,80,50.6,Medium
+CASE-1505,Transfer,773.3,0,0,0,No,85,30.1,Low
+CASE-1506,Refund,1311.87,2,4,19,No,74,83.7,High
+CASE-1507,Account Setup,1154.08,0,0,0,No,30,18.6,Low
+CASE-1508,Refund,1414.38,2,1,13,No,40,55.3,Medium
+CASE-1509,Withdrawal,2181.51,2,0,28,No,56,59.7,Medium
+CASE-1510,Withdrawal,2524.86,0,0,0,No,29,33.1,Low
+CASE-1511,Payment,1909.43,2,0,8,No,51,43.7,Medium
+CASE-1512,Refund,4679.2,0,4,0,No,48,64.0,Medium
+CASE-1513,Account Setup,37.6,0,1,14,No,79,39.2,Low
+CASE-1514,Transfer,336.82,1,2,11,No,30,48.4,Medium
+CASE-1515,Transfer,21.39,3,3,5,No,48,79.0,High
+CASE-1516,Payment,1573.95,0,0,10,No,19,30.8,Low
+CASE-1517,Account Setup,3434.62,0,0,26,No,32,40.0,Medium
+CASE-1518,Refund,428.54,1,0,0,No,74,25.7,Low
+CASE-1519,Transfer,3936.65,1,0,0,No,51,34.4,Low
+CASE-1520,Payment,103.24,1,0,25,No,85,35.0,Low
+CASE-1521,Payment,4097.09,0,0,12,No,46,33.0,Low
+CASE-1522,Refund,659.92,0,0,26,No,83,27.3,Low
+CASE-1523,Account Setup,170.41,0,0,13,No,33,20.1,Low
+CASE-1524,Account Setup,1007.92,2,0,22,No,56,51.8,Medium
+CASE-1525,Payment,455.14,0,0,6,Yes,54,38.3,Low
+CASE-1526,Payment,512.94,0,4,20,No,38,53.9,Medium
+CASE-1527,Payment,560.72,4,1,27,No,61,74.8,High
+CASE-1528,Transfer,2447.02,0,3,12,No,36,58.5,Medium
+CASE-1529,Account Setup,1172.06,5,0,0,No,25,72.8,High
+CASE-1530,Account Setup,569.44,1,0,0,No,83,32.8,Low
+CASE-1531,Refund,1423.7,2,1,0,No,58,47.1,Medium
+CASE-1532,Refund,1898.97,0,0,0,No,78,33.2,Low
+CASE-1533,Payment,487.47,0,0,1,No,43,13.5,Low
+CASE-1534,Withdrawal,810.5,1,0,11,No,46,39.7,Low
+CASE-1535,Refund,204.97,2,0,13,No,83,53.8,Medium
+CASE-1536,Account Setup,309.78,1,0,6,No,36,20.3,Low
+CASE-1537,Transfer,1724.4,0,0,14,No,85,41.4,Medium
+CASE-1538,Payment,310.31,1,0,0,No,75,23.6,Low
+CASE-1539,Transfer,1127.18,1,0,0,No,74,29.0,Low
+CASE-1540,Refund,1861.89,1,0,0,No,54,34.1,Low
+CASE-1541,Withdrawal,179.55,1,1,10,No,78,52.5,Medium
+CASE-1542,Transfer,1266.61,2,0,0,No,47,39.8,Low
+CASE-1543,Withdrawal,454.71,1,0,0,No,42,32.5,Low
+CASE-1544,Withdrawal,4952.29,0,2,5,No,82,56.5,Medium
+CASE-1545,Payment,1001.15,0,0,22,Yes,23,44.3,Medium
+CASE-1546,Transfer,2469.79,0,0,0,No,35,25.5,Low
+CASE-1547,Withdrawal,1208.52,0,0,15,Yes,27,59.2,Medium
+CASE-1548,Payment,76.57,0,0,16,No,28,26.5,Low
+CASE-1549,Withdrawal,1514.21,0,0,22,No,82,54.9,Medium
+CASE-1550,Payment,4546.3,0,1,28,No,82,50.8,Medium
+CASE-1551,Account Setup,1390.49,0,0,0,No,69,12.4,Low
+CASE-1552,Payment,2575.45,2,0,0,No,84,43.5,Medium
+CASE-1553,Payment,3243.92,3,0,26,No,48,64.5,Medium
+CASE-1554,Account Setup,398.31,0,0,7,No,34,18.1,Low
+CASE-1555,Payment,367.47,4,0,12,No,72,62.5,Medium
+CASE-1556,Transfer,1426.19,0,0,16,No,53,34.9,Low
+CASE-1557,Transfer,804.07,0,0,17,No,43,35.4,Low
+CASE-1558,Withdrawal,2757.57,0,0,28,No,70,43.0,Medium
+CASE-1559,Withdrawal,3464.22,0,0,30,No,34,51.2,Medium
+CASE-1560,Withdrawal,664.09,1,0,19,No,42,44.8,Medium
+CASE-1561,Transfer,415.49,1,1,0,No,19,46.4,Medium
+CASE-1562,Transfer,2284.78,0,0,25,No,22,44.5,Medium
+CASE-1563,Transfer,491.97,0,0,0,No,21,30.0,Low
+CASE-1564,Payment,2604.14,0,0,0,No,53,14.2,Low
+CASE-1565,Payment,836.79,0,1,26,Yes,23,59.0,Medium
+CASE-1566,Payment,1661.9,0,0,0,No,38,25.0,Low
+CASE-1567,Payment,160.62,0,0,0,No,43,9.3,Low
+CASE-1568,Refund,1476.69,2,1,0,No,72,48.6,Medium
+CASE-1569,Payment,911.58,3,2,24,No,56,73.4,High
+CASE-1570,Payment,1335.04,0,0,9,No,50,24.1,Low
+CASE-1571,Withdrawal,285.91,3,0,17,Yes,31,88.6,High
+CASE-1572,Payment,2012.68,0,1,0,No,73,33.5,Low
+CASE-1573,Withdrawal,2989.44,0,4,20,No,38,76.6,High
+CASE-1574,Account Setup,376.44,0,2,20,No,63,50.2,Medium
+CASE-1575,Refund,160.92,1,0,1,No,33,37.8,Low
+CASE-1576,Transfer,45.88,4,0,5,No,33,68.4,Medium
+CASE-1577,Refund,1550.71,1,0,0,No,46,37.7,Low
+CASE-1578,Payment,1411.28,0,1,29,No,25,42.1,Medium
+CASE-1579,Payment,1196.79,1,0,15,No,20,46.1,Medium
+CASE-1580,Payment,405.84,0,0,28,Yes,36,47.8,Medium
+CASE-1581,Refund,753.67,2,1,1,No,83,49.9,Medium
+CASE-1582,Payment,1363.86,0,0,21,No,39,28.7,Low
+CASE-1583,Payment,1040.05,0,2,20,No,63,44.9,Medium
+CASE-1584,Withdrawal,6617.7,0,0,17,No,30,47.1,Medium
+CASE-1585,Transfer,230.04,1,0,29,Yes,50,63.2,Medium
+CASE-1586,Transfer,1791.88,0,0,5,No,22,26.8,Low
+CASE-1587,Transfer,787.07,1,1,0,No,44,39.9,Low
+CASE-1588,Transfer,848.45,0,0,16,No,41,34.3,Low
+CASE-1589,Transfer,1906.63,1,0,19,No,84,54.5,Medium
+CASE-1590,Transfer,1778.61,2,3,12,No,80,79.1,High
+CASE-1591,Withdrawal,7119.08,2,0,0,No,65,65.1,Medium
+CASE-1592,Transfer,216.13,0,0,9,Yes,80,51.2,Medium
+CASE-1593,Payment,174.91,0,0,1,No,29,18.6,Low
+CASE-1594,Account Setup,1942.87,0,0,6,No,45,26.6,Low
+CASE-1595,Payment,1305.5,1,0,15,No,61,40.5,Medium
+CASE-1596,Withdrawal,490.64,0,0,20,No,60,34.4,Low
+CASE-1597,Transfer,134.13,0,0,0,No,34,19.5,Low
+CASE-1598,Transfer,144.33,0,0,5,No,57,20.2,Low
+CASE-1599,Transfer,3379.18,0,0,0,No,66,26.3,Low
+CASE-1600,Transfer,329.54,1,0,0,No,74,30.8,Low
+CASE-1601,Payment,595.95,0,0,21,No,81,35.5,Low
+CASE-1602,Transfer,395.55,1,0,27,No,74,37.5,Low
+CASE-1603,Transfer,667.75,0,0,4,No,60,17.7,Low
+CASE-1604,Transfer,117.93,0,0,20,Yes,40,54.3,Medium
+CASE-1605,Payment,1108.02,0,0,26,No,44,25.7,Low
+CASE-1606,Transfer,115.01,0,1,24,No,75,39.5,Low
+CASE-1607,Payment,2426.83,0,0,0,No,54,24.7,Low
+CASE-1608,Payment,409.3,1,2,29,No,23,52.1,Medium
+CASE-1609,Withdrawal,1174.83,0,3,4,No,82,53.1,Medium
+CASE-1610,Transfer,3191.38,2,0,2,Yes,23,74.4,High
+CASE-1611,Withdrawal,1588.5,0,0,0,No,67,32.9,Low
+CASE-1612,Withdrawal,1152.0,0,0,8,No,39,32.5,Low
+CASE-1613,Transfer,598.08,1,1,0,No,42,37.6,Low
+CASE-1614,Account Setup,617.45,0,0,0,No,68,21.8,Low
+CASE-1615,Refund,1670.66,0,0,1,No,65,34.9,Low
+CASE-1616,Transfer,7719.25,0,0,22,No,82,53.5,Medium
+CASE-1617,Payment,1636.35,0,1,25,No,77,46.8,Medium
+CASE-1618,Account Setup,1233.93,2,1,1,No,63,46.2,Medium
+CASE-1619,Withdrawal,1977.62,0,0,24,No,53,40.1,Medium
+CASE-1620,Transfer,948.81,1,0,24,No,75,42.6,Medium
+CASE-1621,Transfer,103.04,2,0,20,No,55,49.4,Medium
+CASE-1622,Payment,1249.32,0,0,0,No,28,15.8,Low
+CASE-1623,Payment,4751.81,3,2,17,No,29,84.5,High
+CASE-1624,Withdrawal,299.11,0,0,28,Yes,59,59.8,Medium
+CASE-1625,Payment,1766.8,4,0,17,No,56,67.4,Medium
+CASE-1626,Payment,346.47,0,0,2,No,28,9.9,Low
+CASE-1627,Withdrawal,1161.25,1,2,9,No,53,57.2,Medium
+CASE-1628,Transfer,162.51,0,1,15,No,69,37.0,Low
+CASE-1629,Payment,907.77,0,0,10,No,48,23.7,Low
+CASE-1630,Withdrawal,2126.88,1,1,0,No,50,46.7,Medium
+CASE-1631,Account Setup,650.58,1,0,1,No,30,27.6,Low
+CASE-1632,Payment,1650.04,0,0,22,No,35,31.3,Low
+CASE-1633,Payment,2390.41,0,0,25,No,58,35.3,Low
+CASE-1634,Transfer,3939.6,1,0,0,No,75,32.6,Low
+CASE-1635,Payment,411.12,1,0,28,Yes,73,59.4,Medium
+CASE-1636,Payment,774.53,4,2,2,No,41,67.0,Medium
+CASE-1637,Transfer,258.05,1,0,16,No,48,45.1,Medium
+CASE-1638,Payment,7345.98,4,0,20,Yes,72,100.0,High
+CASE-1639,Payment,3935.96,1,0,22,Yes,27,64.7,Medium
+CASE-1640,Transfer,1174.65,0,0,28,No,77,35.3,Low
+CASE-1641,Payment,2778.06,0,2,1,No,19,43.3,Medium
+CASE-1642,Transfer,1113.95,1,0,24,No,32,45.3,Medium
+CASE-1643,Payment,1475.6,1,0,0,No,20,36.5,Low
+CASE-1644,Transfer,150.02,0,1,18,No,60,35.0,Low
+CASE-1645,Account Setup,2121.4,0,0,19,No,48,38.9,Low
+CASE-1646,Payment,214.96,4,0,17,Yes,84,92.1,High
+CASE-1647,Withdrawal,2633.63,0,0,0,No,73,31.1,Low
+CASE-1648,Withdrawal,2295.08,0,0,25,No,80,48.1,Medium
+CASE-1649,Payment,1860.33,0,5,0,No,32,68.4,Medium
+CASE-1650,Transfer,65.25,0,1,0,No,27,24.5,Low
+CASE-1651,Payment,551.73,0,0,18,No,55,28.9,Low
+CASE-1652,Payment,467.98,0,1,8,No,64,23.9,Low
+CASE-1653,Withdrawal,679.75,0,0,24,No,74,31.7,Low
+CASE-1654,Payment,147.59,1,0,4,No,67,24.1,Low
+CASE-1655,Transfer,4155.93,0,0,0,No,32,35.1,Low
+CASE-1656,Payment,1220.49,2,0,23,No,35,36.1,Low
+CASE-1657,Payment,556.9,2,0,11,No,19,52.1,Medium
+CASE-1658,Withdrawal,768.71,0,0,0,No,60,16.5,Low
+CASE-1659,Payment,899.15,1,2,19,No,43,51.5,Medium
+CASE-1660,Payment,1386.67,0,0,10,No,55,24.6,Low
+CASE-1661,Refund,1097.51,2,0,14,No,59,51.7,Medium
+CASE-1662,Withdrawal,3787.24,0,0,7,No,22,30.7,Low
+CASE-1663,Transfer,1040.64,1,0,23,No,28,37.0,Low
+CASE-1664,Transfer,7282.39,1,0,23,No,82,65.5,Medium
+CASE-1665,Transfer,2870.0,0,0,18,No,51,43.0,Medium
+CASE-1666,Transfer,360.76,0,1,0,No,18,34.3,Low
+CASE-1667,Transfer,4011.7,1,0,24,No,19,62.8,Medium
+CASE-1668,Transfer,195.57,1,0,16,Yes,37,64.5,Medium
+CASE-1669,Payment,2561.09,0,0,18,No,78,36.8,Low
+CASE-1670,Transfer,728.56,1,0,3,No,38,31.1,Low
+CASE-1671,Account Setup,3165.29,0,0,25,No,85,38.0,Low
+CASE-1672,Transfer,3048.07,1,1,19,No,29,56.5,Medium
+CASE-1673,Payment,2469.27,0,0,0,No,39,24.2,Low
+CASE-1674,Payment,2351.19,2,0,5,No,37,36.8,Low
+CASE-1675,Refund,555.07,0,0,26,Yes,18,61.7,Medium
+CASE-1676,Transfer,136.57,0,0,0,No,47,14.1,Low
+CASE-1677,Payment,783.71,0,0,29,No,41,26.4,Low
+CASE-1678,Refund,295.88,0,1,17,No,31,31.2,Low
+CASE-1679,Account Setup,1790.92,0,0,15,No,53,39.1,Low
+CASE-1680,Account Setup,647.2,0,1,0,No,41,19.4,Low
+CASE-1681,Payment,5580.39,2,0,0,No,77,46.8,Medium
+CASE-1682,Transfer,1546.53,0,1,28,No,72,46.7,Medium
+CASE-1683,Withdrawal,2603.01,0,0,0,No,41,38.0,Low
+CASE-1684,Refund,223.25,0,0,21,No,41,32.5,Low
+CASE-1685,Payment,2980.91,0,0,4,No,71,15.3,Low
+CASE-1686,Payment,3851.2,0,2,0,No,43,33.3,Low
+CASE-1687,Payment,1011.4,0,0,0,No,83,16.6,Low
+CASE-1688,Withdrawal,1408.07,0,0,11,No,55,37.8,Low
+CASE-1689,Transfer,2181.04,0,0,29,No,82,40.7,Medium
+CASE-1690,Payment,298.26,0,1,3,No,68,18.7,Low
+CASE-1691,Payment,1057.44,0,0,3,No,52,19.3,Low
+CASE-1692,Payment,772.9,0,1,2,No,60,22.7,Low
+CASE-1693,Transfer,247.39,0,0,10,No,46,29.7,Low
+CASE-1694,Transfer,697.19,4,0,7,No,54,57.5,Medium
+CASE-1695,Withdrawal,115.91,0,0,25,No,75,35.6,Low
+CASE-1696,Payment,49.23,1,3,9,No,71,61.6,Medium
+CASE-1697,Payment,227.83,0,0,9,No,56,19.5,Low
+CASE-1698,Transfer,4959.93,1,3,0,No,59,72.9,High
+CASE-1699,Payment,1206.19,1,0,30,No,45,37.4,Low
+CASE-1700,Payment,5074.27,0,0,0,No,46,25.4,Low
+CASE-1701,Transfer,859.77,4,0,0,No,60,59.9,Medium
+CASE-1702,Payment,570.55,0,0,16,No,20,37.4,Low
+CASE-1703,Transfer,1068.26,0,1,13,No,27,36.3,Low
+CASE-1704,Transfer,878.42,1,3,5,No,76,57.9,Medium
+CASE-1705,Refund,177.51,2,2,6,No,31,47.4,Medium
+CASE-1706,Payment,1545.92,0,1,21,No,64,35.7,Low
+CASE-1707,Account Setup,375.09,0,0,0,No,59,10.5,Low
+CASE-1708,Payment,1459.75,0,0,23,No,49,24.2,Low
+CASE-1709,Withdrawal,1585.6,0,3,15,No,49,66.7,Medium
+CASE-1710,Withdrawal,257.36,1,0,6,No,59,28.8,Low
+CASE-1711,Payment,104.97,0,1,7,No,49,25.6,Low
+CASE-1712,Payment,2286.39,0,1,0,No,43,25.6,Low
+CASE-1713,Payment,933.72,0,0,20,No,18,29.2,Low
+CASE-1714,Payment,99.89,0,5,10,No,73,60.3,Medium
+CASE-1715,Refund,7917.9,0,0,1,No,19,44.4,Medium
+CASE-1716,Account Setup,99.28,1,0,13,No,47,39.2,Low
+CASE-1717,Refund,1791.34,4,0,30,No,69,80.0,High
+CASE-1718,Transfer,6182.95,2,0,6,No,26,60.5,Medium
+CASE-1719,Withdrawal,420.04,0,0,27,No,39,31.8,Low
+CASE-1720,Refund,240.16,2,0,2,No,51,45.6,Medium
+CASE-1721,Transfer,204.11,1,1,0,No,66,31.5,Low
+CASE-1722,Transfer,552.05,1,3,0,No,18,60.2,Medium
+CASE-1723,Withdrawal,169.78,0,0,6,No,70,26.0,Low
+CASE-1724,Payment,1777.27,0,0,0,No,57,16.4,Low
+CASE-1725,Account Setup,106.47,0,2,0,No,62,28.8,Low
+CASE-1726,Transfer,1078.26,0,0,27,No,85,32.2,Low
+CASE-1727,Withdrawal,8579.32,0,0,24,No,26,59.9,Medium
+CASE-1728,Transfer,2532.77,0,0,19,No,39,45.0,Medium
+CASE-1729,Transfer,1442.62,0,0,0,No,35,20.1,Low
+CASE-1730,Transfer,558.47,1,0,0,No,60,28.4,Low
+CASE-1731,Account Setup,1476.83,0,3,0,No,56,29.9,Low
+CASE-1732,Withdrawal,1133.12,0,0,19,No,23,37.6,Low
+CASE-1733,Payment,842.91,4,0,27,No,65,68.8,Medium
+CASE-1734,Payment,220.12,3,0,6,No,24,38.0,Low
+CASE-1735,Account Setup,3275.31,1,0,0,No,33,33.8,Low
+CASE-1736,Payment,906.17,5,0,10,No,18,78.7,High
+CASE-1737,Account Setup,334.67,0,1,3,No,54,27.4,Low
+CASE-1738,Payment,697.73,4,1,4,Yes,54,84.5,High
+CASE-1739,Payment,811.99,0,0,14,No,81,20.9,Low
+CASE-1740,Payment,2646.37,0,2,18,No,79,52.4,Medium
+CASE-1741,Payment,1994.22,0,1,0,No,78,38.5,Low
+CASE-1742,Withdrawal,2209.99,0,1,0,No,50,43.7,Medium
+CASE-1743,Payment,26.64,0,0,30,No,83,32.9,Low
+CASE-1744,Transfer,817.18,1,0,0,No,47,33.6,Low
+CASE-1745,Account Setup,994.77,1,0,0,No,37,17.7,Low
+CASE-1746,Payment,39.07,0,0,0,No,77,23.8,Low
+CASE-1747,Payment,461.28,0,0,0,No,41,10.1,Low
+CASE-1748,Refund,2152.49,2,0,4,No,21,60.2,Medium
+CASE-1749,Withdrawal,231.2,1,2,22,No,54,58.3,Medium
+CASE-1750,Transfer,1159.58,0,2,2,No,21,41.0,Medium
+CASE-1751,Refund,373.49,1,2,7,No,35,46.0,Medium
+CASE-1752,Withdrawal,28.29,0,0,17,No,83,45.3,Medium
+CASE-1753,Payment,424.03,0,0,9,No,65,18.4,Low
+CASE-1754,Transfer,5596.68,3,0,25,No,50,78.3,High
+CASE-1755,Withdrawal,2435.73,0,0,25,No,75,45.7,Medium
+CASE-1756,Withdrawal,4822.52,0,0,0,No,45,40.4,Medium
+CASE-1757,Payment,1013.72,2,0,21,No,52,44.6,Medium
+CASE-1758,Account Setup,184.36,1,0,7,No,27,27.8,Low
+CASE-1759,Withdrawal,1200.98,0,1,30,No,82,52.9,Medium
+CASE-1760,Transfer,918.74,0,0,8,No,59,21.7,Low
+CASE-1761,Payment,2800.29,0,1,30,No,26,39.1,Low
+CASE-1762,Transfer,164.85,1,0,20,No,77,46.1,Medium
+CASE-1763,Withdrawal,1014.85,0,0,0,No,32,20.3,Low
+CASE-1764,Transfer,253.86,0,0,11,No,74,19.7,Low
+CASE-1765,Payment,598.84,4,0,30,No,39,69.8,Medium
+CASE-1766,Withdrawal,2015.44,0,0,24,No,81,40.2,Medium
+CASE-1767,Account Setup,979.45,0,0,0,Yes,58,39.6,Low
+CASE-1768,Payment,717.14,0,0,18,No,73,28.7,Low
+CASE-1769,Account Setup,762.49,1,0,2,No,40,26.9,Low
+CASE-1770,Transfer,932.74,0,0,0,No,42,18.6,Low
+CASE-1771,Account Setup,2315.79,0,2,5,No,23,36.2,Low
+CASE-1772,Transfer,3349.61,2,0,0,No,51,49.2,Medium
+CASE-1773,Payment,4672.84,0,1,23,No,80,49.5,Medium
+CASE-1774,Withdrawal,2329.01,0,0,2,Yes,26,57.9,Medium
+CASE-1775,Transfer,578.4,0,3,23,No,77,60.5,Medium
+CASE-1776,Transfer,1757.78,0,1,0,No,66,36.5,Low
+CASE-1777,Withdrawal,873.32,0,0,1,No,68,21.8,Low
+CASE-1778,Withdrawal,450.89,0,0,0,No,77,35.1,Low
+CASE-1779,Withdrawal,2767.07,0,2,0,No,54,49.3,Medium
+CASE-1780,Withdrawal,68.78,0,0,0,No,48,23.0,Low
+CASE-1781,Payment,3490.54,2,0,0,No,58,42.9,Medium
+CASE-1782,Payment,938.39,5,0,11,No,79,71.3,High
+CASE-1783,Payment,1530.86,1,1,0,No,75,38.6,Low
+CASE-1784,Transfer,1625.37,2,1,6,Yes,31,89.4,High
+CASE-1785,Refund,3392.38,0,0,4,No,53,23.3,Low
+CASE-1786,Payment,1528.66,4,0,25,No,53,73.7,High
+CASE-1787,Payment,1437.62,0,0,26,No,25,24.4,Low
+CASE-1788,Payment,113.47,4,0,9,No,43,56.4,Medium
+CASE-1789,Refund,1105.99,5,4,2,No,53,100.0,High
+CASE-1790,Transfer,254.08,1,0,0,No,65,30.1,Low
+CASE-1791,Payment,2015.88,5,0,29,No,45,87.2,High
+CASE-1792,Payment,1086.84,0,0,0,No,85,20.8,Low
+CASE-1793,Withdrawal,1720.22,0,1,0,No,79,47.2,Medium
+CASE-1794,Transfer,73.85,0,0,0,No,68,16.8,Low
+CASE-1795,Account Setup,142.91,0,0,1,No,59,18.2,Low
+CASE-1796,Refund,1899.88,0,0,0,No,46,28.3,Low
+CASE-1797,Payment,122.22,1,0,21,No,27,32.4,Low
+CASE-1798,Withdrawal,120.88,5,0,0,No,56,72.9,High
+CASE-1799,Refund,28.27,0,0,15,No,18,35.9,Low
+CASE-1800,Withdrawal,4712.54,1,0,0,No,56,51.3,Medium
+CASE-1801,Transfer,2016.3,3,3,0,No,38,84.3,High
+CASE-1802,Payment,663.7,3,1,27,No,82,73.0,High
+CASE-1803,Withdrawal,537.61,4,4,0,No,32,95.2,High
+CASE-1804,Payment,655.49,0,0,23,No,21,35.6,Low
+CASE-1805,Withdrawal,2245.17,4,3,11,No,77,100.0,High
+CASE-1806,Refund,1634.27,1,0,0,No,78,37.4,Low
+CASE-1807,Refund,317.21,0,0,29,No,37,26.8,Low
+CASE-1808,Payment,296.94,0,0,0,No,27,11.5,Low
+CASE-1809,Transfer,165.37,1,0,24,No,51,40.8,Medium
+CASE-1810,Refund,1629.55,0,0,0,No,65,23.0,Low
+CASE-1811,Account Setup,2178.26,1,0,24,No,50,43.6,Medium
+CASE-1812,Transfer,471.92,1,0,0,No,78,37.1,Low
+CASE-1813,Refund,41.75,0,0,10,No,27,26.7,Low
+CASE-1814,Account Setup,138.62,0,0,21,Yes,71,54.1,Medium
+CASE-1815,Payment,5166.48,1,0,28,Yes,82,78.1,High
+CASE-1816,Payment,535.28,0,0,27,No,18,31.8,Low
+CASE-1817,Payment,2209.46,0,1,23,No,22,43.0,Medium
+CASE-1818,Transfer,1479.9,0,1,26,No,32,40.4,Medium
+CASE-1819,Payment,731.75,0,0,0,No,45,16.7,Low
+CASE-1820,Account Setup,355.42,3,0,0,No,40,50.6,Medium
+CASE-1821,Transfer,204.12,0,0,0,No,34,17.6,Low
+CASE-1822,Payment,1441.82,1,1,4,No,30,35.0,Low
+CASE-1823,Payment,2245.04,0,0,4,No,31,18.2,Low
+CASE-1824,Payment,1558.83,0,0,11,No,28,35.3,Low
+CASE-1825,Refund,1143.5,2,0,0,No,45,35.2,Low
+CASE-1826,Payment,74.28,1,0,17,No,59,38.4,Low
+CASE-1827,Payment,5196.12,0,0,0,Yes,78,54.2,Medium
+CASE-1828,Withdrawal,2414.54,0,1,1,No,81,43.5,Medium
+CASE-1829,Payment,529.71,0,0,9,No,48,25.4,Low
+CASE-1830,Transfer,5875.81,0,0,22,No,27,44.1,Medium
+CASE-1831,Payment,1391.51,1,1,19,No,25,51.7,Medium
+CASE-1832,Transfer,1319.93,0,1,15,No,38,40.0,Medium
+CASE-1833,Transfer,2077.92,0,0,0,No,76,35.4,Low
+CASE-1834,Payment,2515.13,0,0,11,No,67,29.4,Low
+CASE-1835,Payment,1612.76,3,0,0,No,47,53.6,Medium
+CASE-1836,Refund,215.61,5,3,4,No,34,87.0,High
+CASE-1837,Payment,629.34,0,0,5,No,37,12.3,Low
+CASE-1838,Payment,3958.38,1,3,0,No,65,60.2,Medium
+CASE-1839,Withdrawal,391.59,0,0,0,No,19,30.8,Low
+CASE-1840,Transfer,708.22,0,0,29,No,54,32.5,Low
+CASE-1841,Withdrawal,858.65,1,0,29,No,18,48.6,Medium
+CASE-1842,Transfer,878.13,3,0,3,No,21,56.1,Medium
+CASE-1843,Refund,1433.76,4,0,0,Yes,71,86.9,High
+CASE-1844,Transfer,4309.05,0,0,0,No,42,30.5,Low
+CASE-1845,Payment,423.02,0,0,4,No,20,24.5,Low
+CASE-1846,Transfer,204.31,1,4,28,No,26,74.6,High
+CASE-1847,Refund,339.98,0,0,0,No,51,17.2,Low
+CASE-1848,Payment,3279.55,0,1,20,No,60,41.0,Medium
+CASE-1849,Payment,1566.89,0,0,0,No,39,20.3,Low
+CASE-1850,Transfer,515.11,1,0,30,No,19,48.6,Medium
+CASE-1851,Withdrawal,2548.8,0,0,4,No,83,39.3,Low
+CASE-1852,Transfer,2973.92,0,0,21,No,49,38.5,Low
+CASE-1853,Account Setup,2821.22,3,3,2,No,33,84.3,High
+CASE-1854,Transfer,3778.6,0,0,15,No,18,49.0,Medium
+CASE-1855,Transfer,446.01,0,0,0,No,65,18.0,Low
+CASE-1856,Transfer,2120.0,0,0,0,No,67,31.4,Low
+CASE-1857,Payment,935.78,0,0,28,Yes,30,53.2,Medium
+CASE-1858,Payment,2777.73,0,0,27,Yes,32,53.2,Medium
+CASE-1859,Transfer,1965.64,0,1,26,No,70,44.4,Medium
+CASE-1860,Withdrawal,2257.16,2,1,14,No,61,65.6,Medium
+CASE-1861,Payment,1611.38,0,0,22,No,25,28.5,Low
+CASE-1862,Payment,302.98,4,0,0,Yes,63,86.3,High
+CASE-1863,Payment,1191.28,0,0,2,No,36,16.9,Low
+CASE-1864,Payment,6276.89,0,0,1,No,55,29.0,Low
+CASE-1865,Payment,4166.2,0,0,15,No,28,39.8,Low
+CASE-1866,Transfer,76.2,0,0,3,No,60,17.9,Low
+CASE-1867,Transfer,280.15,1,0,0,No,37,23.1,Low
+CASE-1868,Account Setup,221.88,0,0,13,No,37,15.9,Low
+CASE-1869,Refund,1951.83,0,0,23,No,38,44.7,Medium
+CASE-1870,Payment,2563.85,2,0,4,No,74,47.5,Medium
+CASE-1871,Payment,370.27,3,0,0,No,67,42.0,Medium
+CASE-1872,Withdrawal,1067.38,2,0,0,No,43,47.2,Medium
+CASE-1873,Payment,2765.48,0,1,0,No,47,31.8,Low
+CASE-1874,Transfer,1989.65,1,0,0,No,48,40.2,Medium
+CASE-1875,Transfer,1182.11,0,0,15,No,59,27.0,Low
+CASE-1876,Withdrawal,1348.67,0,0,13,No,85,27.7,Low
+CASE-1877,Withdrawal,1075.01,0,2,17,No,78,60.1,Medium
+CASE-1878,Transfer,539.77,0,0,3,No,78,17.1,Low
+CASE-1879,Transfer,1258.69,0,0,23,No,85,35.5,Low
+CASE-1880,Transfer,1761.39,0,0,0,No,34,26.7,Low
+CASE-1881,Withdrawal,3109.17,2,1,8,No,36,64.4,Medium
+CASE-1882,Transfer,1527.1,0,3,22,No,68,65.1,Medium
+CASE-1883,Transfer,2157.7,0,0,0,No,80,29.6,Low
+CASE-1884,Withdrawal,271.66,0,2,0,No,47,41.4,Medium
+CASE-1885,Transfer,938.61,3,3,26,No,42,86.5,High
+CASE-1886,Withdrawal,24.06,0,2,2,No,43,50.3,Medium
+CASE-1887,Transfer,434.9,0,0,17,No,73,27.2,Low
+CASE-1888,Transfer,1954.47,2,0,0,No,39,48.1,Medium
+CASE-1889,Transfer,7217.25,2,0,17,No,36,68.5,Medium
+CASE-1890,Withdrawal,166.67,0,1,1,No,48,31.1,Low
+CASE-1891,Account Setup,779.98,1,0,0,No,43,21.3,Low
+CASE-1892,Account Setup,2424.69,1,0,14,No,59,44.4,Medium
+CASE-1893,Payment,352.3,1,0,0,No,58,25.2,Low
+CASE-1894,Withdrawal,1224.81,0,1,4,No,40,27.6,Low
+CASE-1895,Transfer,1991.16,2,1,0,No,64,57.5,Medium
+CASE-1896,Payment,1445.61,0,0,0,No,30,20.0,Low
+CASE-1897,Account Setup,322.43,0,1,0,No,83,27.9,Low
+CASE-1898,Transfer,668.65,0,0,0,No,83,24.0,Low
+CASE-1899,Transfer,2307.27,0,1,27,No,33,53.5,Medium
+CASE-1900,Transfer,1221.92,0,0,0,No,45,16.6,Low
+CASE-1901,Transfer,17.87,1,0,8,No,52,45.0,Medium
+CASE-1902,Transfer,2156.88,0,2,0,No,58,47.4,Medium
+CASE-1903,Payment,63.92,0,0,1,No,48,10.8,Low
+CASE-1904,Payment,2064.06,0,1,27,No,49,39.7,Low
+CASE-1905,Account Setup,349.37,0,0,0,No,71,14.2,Low
+CASE-1906,Account Setup,4767.76,4,0,29,No,76,80.6,High
+CASE-1907,Payment,698.16,0,0,0,No,58,14.9,Low
+CASE-1908,Payment,603.86,0,0,19,No,83,26.9,Low
+CASE-1909,Payment,251.82,0,0,11,No,71,21.0,Low
+CASE-1910,Payment,557.07,0,0,26,No,57,21.5,Low
+CASE-1911,Payment,3149.1,0,0,11,No,45,31.2,Low
+CASE-1912,Withdrawal,8423.12,1,0,11,No,54,67.6,Medium
+CASE-1913,Payment,699.03,4,4,0,No,82,87.5,High
+CASE-1914,Payment,902.97,0,3,0,No,72,39.3,Low
+CASE-1915,Payment,1930.58,1,0,27,No,21,52.3,Medium
+CASE-1916,Payment,3269.91,1,1,2,No,27,45.2,Medium
+CASE-1917,Refund,1358.58,2,0,4,No,64,34.4,Low
+CASE-1918,Withdrawal,755.2,0,0,20,No,31,35.5,Low
+CASE-1919,Transfer,808.13,0,1,2,No,55,25.8,Low
+CASE-1920,Account Setup,1794.21,0,3,28,No,29,60.2,Medium
+CASE-1921,Payment,14.84,1,0,19,No,62,40.9,Medium
+CASE-1922,Account Setup,1459.76,2,1,13,No,34,47.7,Medium
+CASE-1923,Withdrawal,668.9,0,0,25,No,52,34.7,Low
+CASE-1924,Payment,2381.26,0,5,0,No,83,69.4,Medium
+CASE-1925,Transfer,156.4,3,0,0,No,58,54.8,Medium
+CASE-1926,Payment,1340.83,2,0,8,No,84,45.7,Medium
+CASE-1927,Payment,993.7,5,0,0,No,46,63.5,Medium
+CASE-1928,Withdrawal,1552.2,1,0,20,No,35,53.2,Medium
+CASE-1929,Payment,110.58,0,0,27,No,37,27.9,Low
+CASE-1930,Transfer,1311.19,0,3,6,Yes,31,69.8,Medium
+CASE-1931,Account Setup,1246.54,1,0,2,No,51,20.2,Low
+CASE-1932,Refund,1243.72,0,0,29,No,66,32.0,Low
+CASE-1933,Payment,1397.57,0,0,7,No,71,11.0,Low
+CASE-1934,Transfer,1702.69,1,0,9,No,48,39.0,Low
+CASE-1935,Payment,2462.05,0,0,3,No,75,16.2,Low
+CASE-1936,Transfer,481.7,1,0,27,No,59,41.2,Medium
+CASE-1937,Refund,2624.88,0,0,12,No,75,28.4,Low
+CASE-1938,Transfer,1044.5,4,0,20,No,47,63.9,Medium
+CASE-1939,Payment,130.28,0,0,22,No,42,24.7,Low
+CASE-1940,Payment,100.5,0,1,2,No,80,24.3,Low
+CASE-1941,Payment,620.24,1,2,6,No,36,39.5,Low
+CASE-1942,Withdrawal,2314.96,0,0,24,Yes,25,66.8,Medium
+CASE-1943,Account Setup,1854.86,1,0,3,No,20,48.4,Medium
+CASE-1944,Transfer,2341.11,1,0,22,No,84,55.8,Medium
+CASE-1945,Transfer,1102.44,0,0,28,No,34,30.3,Low
+CASE-1946,Transfer,880.26,0,0,14,No,31,25.8,Low
+CASE-1947,Refund,249.29,0,0,19,Yes,26,60.0,Medium
+CASE-1948,Account Setup,606.68,0,0,22,No,79,35.3,Low
+CASE-1949,Payment,863.79,3,0,24,No,38,51.1,Medium
+CASE-1950,Withdrawal,149.16,2,0,5,No,54,40.6,Medium
+CASE-1951,Withdrawal,383.87,1,1,0,No,28,39.3,Low
+CASE-1952,Transfer,1377.8,1,4,5,No,37,60.5,Medium
+CASE-1953,Refund,2005.8,0,0,17,No,52,35.9,Low
+CASE-1954,Payment,9618.21,3,0,7,Yes,70,94.1,High
+CASE-1955,Payment,4067.13,1,2,20,No,64,69.6,Medium
+CASE-1956,Payment,1553.2,1,2,3,No,69,51.2,Medium
+CASE-1957,Transfer,830.32,2,0,15,No,25,50.9,Medium
+CASE-1958,Transfer,1526.63,0,0,0,No,21,30.3,Low
+CASE-1959,Withdrawal,2320.23,2,0,20,No,44,60.4,Medium
+CASE-1960,Transfer,198.92,0,0,11,No,61,24.2,Low
+CASE-1961,Withdrawal,801.21,0,0,0,No,57,19.6,Low
+CASE-1962,Transfer,2757.02,0,0,0,No,64,32.0,Low
+CASE-1963,Payment,736.36,4,0,20,No,61,61.9,Medium
+CASE-1964,Payment,1282.5,2,0,8,No,65,42.2,Medium
+CASE-1965,Payment,1339.26,1,1,0,No,69,26.1,Low
+CASE-1966,Withdrawal,315.89,1,0,29,No,85,52.3,Medium
+CASE-1967,Payment,684.68,0,0,18,No,28,25.5,Low
+CASE-1968,Payment,620.85,3,0,29,No,21,69.3,Medium
+CASE-1969,Payment,49.82,0,0,6,No,65,13.0,Low
+CASE-1970,Withdrawal,46.73,0,4,8,No,43,63.0,Medium
+CASE-1971,Refund,2682.98,0,0,26,No,56,36.7,Low
+CASE-1972,Withdrawal,488.39,1,0,10,No,75,39.5,Low
+CASE-1973,Transfer,1104.96,1,1,18,No,36,48.8,Medium
+CASE-1974,Transfer,542.28,0,0,0,No,75,18.9,Low
+CASE-1975,Payment,4247.19,0,2,7,No,45,43.8,Medium
+CASE-1976,Payment,460.23,2,0,0,Yes,83,55.8,Medium
+CASE-1977,Transfer,852.28,0,0,0,No,27,23.5,Low
+CASE-1978,Payment,3102.17,1,0,0,No,75,42.0,Medium
+CASE-1979,Payment,2777.11,4,0,0,No,31,63.0,Medium
+CASE-1980,Payment,318.88,0,1,30,No,32,30.0,Low
+CASE-1981,Withdrawal,2444.11,0,1,0,Yes,50,61.4,Medium
+CASE-1982,Transfer,929.25,1,0,16,No,34,44.1,Medium
+CASE-1983,Transfer,999.48,2,0,24,Yes,41,78.3,High
+CASE-1984,Withdrawal,224.91,0,1,11,No,47,37.0,Low
+CASE-1985,Payment,136.05,4,3,0,Yes,79,100.0,High
+CASE-1986,Withdrawal,1962.6,0,0,19,No,30,36.8,Low
+CASE-1987,Payment,1039.14,0,0,13,No,79,26.6,Low
+CASE-1988,Transfer,871.32,1,0,19,No,64,42.8,Medium
+CASE-1989,Account Setup,1971.27,2,2,21,No,33,68.5,Medium
+CASE-1990,Withdrawal,2185.53,0,0,29,Yes,83,68.0,Medium
+CASE-1991,Withdrawal,269.58,2,0,12,No,60,50.4,Medium
+CASE-1992,Payment,1423.28,0,1,2,No,25,26.9,Low
+CASE-1993,Payment,228.15,0,0,15,No,20,33.2,Low
+CASE-1994,Payment,2097.71,0,0,0,Yes,29,44.0,Medium
+CASE-1995,Transfer,1614.84,2,0,26,No,33,60.7,Medium
+CASE-1996,Refund,4716.45,0,0,0,No,76,43.4,Medium
+CASE-1997,Transfer,117.18,0,0,2,No,66,21.5,Low
+CASE-1998,Refund,98.12,0,0,23,No,80,35.9,Low
+CASE-1999,Payment,507.32,2,0,13,No,79,48.3,Medium

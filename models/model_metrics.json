@@ -1,0 +1,84 @@
+{
+    "accuracy": 0.825,
+    "precision": 0.8445518176885513,
+    "recall": 0.825,
+    "f1_score": 0.8229240084702113,
+    "classes": [
+        "High",
+        "Low",
+        "Medium"
+    ],
+    "confusion_matrix": [
+        [
+            8,
+            0,
+            9
+        ],
+        [
+            0,
+            88,
+            17
+        ],
+        [
+            0,
+            9,
+            69
+        ]
+    ],
+    "classification_report": {
+        "High": {
+            "precision": 1.0,
+            "recall": 0.47058823529411764,
+            "f1-score": 0.64,
+            "support": 17.0
+        },
+        "Low": {
+            "precision": 0.9072164948453608,
+            "recall": 0.8380952380952381,
+            "f1-score": 0.8712871287128713,
+            "support": 105.0
+        },
+        "Medium": {
+            "precision": 0.7263157894736842,
+            "recall": 0.8846153846153846,
+            "f1-score": 0.7976878612716763,
+            "support": 78.0
+        },
+        "accuracy": 0.825,
+        "macro avg": {
+            "precision": 0.877844094773015,
+            "recall": 0.7310996193349135,
+            "f1-score": 0.7696583299948493,
+            "support": 200.0
+        },
+        "weighted avg": {
+            "precision": 0.8445518176885513,
+            "recall": 0.825,
+            "f1-score": 0.8229240084702113,
+            "support": 200.0
+        }
+    },
+    "feature_importances": {
+        "transaction_amount": 0.17800504725307845,
+        "previous_issues": 0.2631125804205137,
+        "failed_attempts": 0.14113927340931437,
+        "delay_days": 0.14268139353224574,
+        "customer_age": 0.11204506748423113,
+        "unusual_activity": 0.08458316018870723,
+        "category": 0.07843347771190917
+    },
+    "encoded_feature_importances": {
+        "transaction_amount": 0.17800504725307845,
+        "previous_issues": 0.2631125804205137,
+        "failed_attempts": 0.14113927340931437,
+        "delay_days": 0.14268139353224574,
+        "customer_age": 0.11204506748423113,
+        "unusual_activity_No": 0.04937494523542656,
+        "unusual_activity_Yes": 0.03520821495328067,
+        "category_Account Setup": 0.0111744105172103,
+        "category_Payment": 0.019759720254440293,
+        "category_Refund": 0.009174521620307477,
+        "category_Transfer": 0.01561180883084808,
+        "category_Withdrawal": 0.02271301648910303
+    }
+}
